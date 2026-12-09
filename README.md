@@ -7,3 +7,6 @@ Initial project setup.
 
 ## Contributing
 Contributions and feedback are welcome.
+
+## Status
+Active.
